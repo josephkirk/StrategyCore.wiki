@@ -12,5 +12,6 @@ All input can be map by player and can be map to gamepad
 
 Camera Zoom movement is handled by blending between Lyra Camera Mode that designer can design by LyraCameraModeTriggerMapping DataAsset which pair a Camera Mode with a float value for priority
 
-Mouse Wheel Down < ---------- > Mouse Wheel Up
-Lower Value Camer Mode < --- > Default Camera Mode < --- > Higher Value Camera Mode
+|    Mouse Wheel Down < ---------- > Mouse Wheel Up
+
+|    Lower Value Camer Mode < --- > Default Camera Mode < --- > Higher Value Camera Mode
